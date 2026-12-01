@@ -48,7 +48,7 @@ Competências técnicas em desenvolvimento contínuo. A intensidade das cores re
 
 ### Desenvolvimento Back-end
 
-![API REST](https://raw.githubusercontent.com/Richardbelo/Richardbelo/main/assets/especializacoes/api-rest.svg)
+![API REST](./assets/especializacoes/api-rest.svg) ![HTTP/HTTPS](./assets/especializacoes/http.svg)
 
 ### Arquitetura e dados
 
