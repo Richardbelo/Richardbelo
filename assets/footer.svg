@@ -1,0 +1,68 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="760" height="100"
+     viewBox="0 0 760 100">
+
+    <defs>
+        <linearGradient id="background"
+                        x1="0%" y1="0%"
+                        x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#080D17"/>
+            <stop offset="100%" stop-color="#102749"/>
+        </linearGradient>
+
+        <pattern id="grid"
+                 width="28" height="20"
+                 patternUnits="userSpaceOnUse">
+            <path d="M28 0 H0 V20"
+                  stroke="#60A5FA"
+                  stroke-opacity="0.06"
+                  fill="none"/>
+        </pattern>
+    </defs>
+
+    <!-- Fundo -->
+    <rect width="760" height="100" rx="7"
+          fill="url(#background)"/>
+
+    <rect width="760" height="100" rx="7"
+          fill="url(#grid)"/>
+
+    <!-- Circuitos decorativos -->
+    <g fill="none"
+       stroke="#3B82F6"
+       stroke-opacity="0.65">
+
+        <path d="M0 25 H55 L75 45 H115
+                 M0 75 H55 L75 55 H115
+                 M760 25 H705 L685 45 H645
+                 M760 75 H705 L685 55 H645"/>
+
+        <circle cx="115" cy="45" r="3"/>
+        <circle cx="115" cy="55" r="3"/>
+        <circle cx="645" cy="45" r="3"/>
+        <circle cx="645" cy="55" r="3"/>
+
+    </g>
+
+    <!-- Titulo -->
+    <text x="380" y="43"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="17"
+          font-weight="bold"
+          letter-spacing="2"
+          fill="#F8FAFC">
+        ENGENHARIA EM EVOLUÇÃO
+    </text>
+
+    <!-- Subtitulo -->
+    <text x="380" y="65"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="12"
+          fill="#94A3B8">
+        Aprender. Construir. Evoluir.
+    </text>
+
+</svg>
