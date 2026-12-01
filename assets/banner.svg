@@ -1,0 +1,68 @@
+ <svg xmlns="http://www.w3.org/2000/svg"
+     width="1360" height="500"
+     viewBox="0 0 340 125">
+
+    <defs>
+        <linearGradient id="background"
+                        x1="0%" y1="0%"
+                        x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#080D17"/>
+            <stop offset="100%" stop-color="#102749"/>
+        </linearGradient>
+
+        <pattern id="grid"
+                 width="34" height="15"
+                 patternUnits="userSpaceOnUse">
+            <path d="M34 0 H0 V15"
+                  fill="none"
+                  stroke="#60A5FA"
+                  stroke-opacity="0.07"/>
+        </pattern>
+    </defs>
+
+    <!-- Fundo em degrade -->
+    <rect width="340" height="125" rx="6"
+          fill="url(#background)"/>
+
+    <!-- Grade tecnologica -->
+    <rect width="340" height="125" rx="6"
+          fill="url(#grid)"/>
+
+    <!-- Circuitos decorativos -->
+    <path d="M0 100 H33 L48 85 H74
+             M340 24 H305 L290 39 H267
+             M340 105 H275 L260 90 H239"
+          fill="none"
+          stroke="#3B82F6"
+          stroke-opacity="0.6"/>
+
+    <!-- Nome -->
+    <text x="170" y="44"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="25"
+          font-weight="bold"
+          fill="#F8FAFC">
+        RICHARD BELO
+    </text>
+
+    <!-- Especializacao -->
+    <text x="170" y="68"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="11"
+          letter-spacing="1"
+          fill="#60A5FA">
+        DESENVOLVEDOR BACK-END EM FORMAÇÃO
+    </text>
+
+    <!-- Formacao academica -->
+    <text x="170" y="89"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="10"
+          fill="#94A3B8">
+        Estudante de Engenharia de Software
+    </text>
+
+</svg>
