@@ -48,7 +48,10 @@ Competências técnicas em desenvolvimento contínuo. A intensidade das cores re
 
 ### Desenvolvimento Back-end
 
-![API REST](./assets/especializacoes/api-rest.svg) ![HTTP/HTTPS](./assets/especializacoes/http.svg)
+![API REST](./assets/especializacoes/api-rest.svg)
+![HTTP/HTTPS](./assets/especializacoes/http.svg)
+![JSON](./assets/especializacoes/json.svg)
+![POO](./assets/especializacoes/poo.svg)
 
 ### Arquitetura e dados
 
