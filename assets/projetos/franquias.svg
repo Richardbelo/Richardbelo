@@ -1,0 +1,116 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="760" height="180"
+     viewBox="0 0 760 180">
+
+    <defs>
+        <linearGradient id="background"
+                        x1="0%" y1="0%"
+                        x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#080D17"/>
+            <stop offset="100%" stop-color="#102749"/>
+        </linearGradient>
+
+        <pattern id="grid"
+                 width="28" height="28"
+                 patternUnits="userSpaceOnUse">
+            <path d="M28 0 H0 V28"
+                  fill="none"
+                  stroke="#60A5FA"
+                  stroke-opacity="0.05"/>
+        </pattern>
+    </defs>
+
+    <!-- Fundo -->
+    <rect x="1" y="1"
+          width="758" height="178" rx="9"
+          fill="url(#background)"
+          stroke="#25466D"/>
+
+    <rect x="1" y="1"
+          width="758" height="178" rx="9"
+          fill="url(#grid)"/>
+
+    <!-- Barra lateral -->
+    <rect x="1" y="18"
+          width="4" height="144" rx="2"
+          fill="#3B82F6"/>
+
+    <!-- Circuitos decorativos -->
+    <path d="M760 70 H725 L705 90 H678
+             M760 150 H720 L700 130 H660"
+          stroke="#3B82F6"
+          stroke-opacity="0.4"
+          fill="none"/>
+
+    <!-- Status -->
+    <circle cx="30" cy="25" r="4"
+            fill="#FBBF24"/>
+
+    <text x="42" y="29"
+          font-family="Arial, sans-serif"
+          font-size="11"
+          font-weight="bold"
+          letter-spacing="1.5"
+          fill="#FBBF24">
+        SPECTRAL PIXELS • EM PLANEJAMENTO
+    </text>
+
+    <!-- Titulo -->
+    <text x="26" y="61"
+          font-family="Arial, sans-serif"
+          font-size="23"
+          font-weight="bold"
+          fill="#F8FAFC">
+        Sistema de Gestão de Franquias
+    </text>
+
+    <!-- Descricao -->
+    <text x="26" y="90"
+          font-family="Arial, sans-serif"
+          font-size="15"
+          fill="#94A3B8">
+        Sistema empresarial de gestão financeira e CRM.
+    </text>
+
+    <text x="26" y="111"
+          font-family="Arial, sans-serif"
+          font-size="15"
+          fill="#94A3B8">
+        Desenvolvimento colaborativo com foco em soluções reutilizáveis.
+    </text>
+
+    <!-- Back-end -->
+    <rect x="26" y="135"
+          width="104" height="25" rx="4"
+          fill="#172F50" stroke="#25466D"/>
+
+    <text x="78" y="152"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="12"
+          fill="#60A5FA">Back-end</text>
+
+    <!-- CRM -->
+    <rect x="138" y="135"
+          width="104" height="25" rx="4"
+          fill="#172F50" stroke="#25466D"/>
+
+    <text x="190" y="152"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="12"
+          fill="#60A5FA">CRM</text>
+
+    <!-- Gestao empresarial -->
+    <rect x="250" y="135"
+          width="160" height="25" rx="4"
+          fill="#172F50" stroke="#25466D"/>
+
+    <text x="330" y="152"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="12"
+          fill="#60A5FA">Gestão empresarial</text>
+
+</svg>
