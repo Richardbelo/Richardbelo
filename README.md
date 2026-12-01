@@ -59,7 +59,12 @@ Competências técnicas em desenvolvimento contínuo. A intensidade das cores re
 ![Banco de Dados Relacional](./assets/especializacoes/banco-de-dados.svg)
 ![SQL](./assets/especializacoes/sql.svg)
 
-### Segurança de aplicações
+
+### Qualidade de software
+
+![Testes Unitários](./assets/especializacoes/testes-unitarios.svg)
+![Testes de Integração](./assets/especializacoes/testes-integracao.svg)
+
 
 ![Autenticação](./assets/especializacoes/autenticacao.svg)
 ![Autorização](./assets/especializacoes/autorizacao.svg)
