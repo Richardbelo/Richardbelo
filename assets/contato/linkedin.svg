@@ -1,0 +1,46 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="250" height="52"
+     viewBox="0 0 250 52">
+
+    <defs>
+        <linearGradient id="background">
+            <stop offset="0%" stop-color="#080D17"/>
+            <stop offset="100%" stop-color="#102749"/>
+        </linearGradient>
+    </defs>
+
+    <rect x="1" y="1"
+          width="248" height="50" rx="6"
+          fill="url(#background)"
+          stroke="#3B82F6"/>
+
+    <rect x="13" y="12"
+          width="28" height="28" rx="4"
+          fill="#0A66C2"/>
+
+    <text x="27" y="34"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-weight="bold"
+          font-size="23"
+          fill="#FFFFFF">in</text>
+
+    <text x="54" y="23"
+          font-family="Arial, sans-serif"
+          font-weight="bold"
+          font-size="13"
+          fill="#F8FAFC">LINKEDIN</text>
+
+    <text x="54" y="37"
+          font-family="Arial, sans-serif"
+          font-size="10"
+          fill="#94A3B8">Conecte-se comigo</text>
+
+    <path d="M215 26 H231
+             M225 20 L231 26 L225 32"
+          stroke="#60A5FA"
+          stroke-width="1.5"
+          fill="none"/>
+
+</svg>
