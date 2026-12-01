@@ -1,0 +1,30 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="210" height="32"
+     viewBox="0 0 210 32">
+
+    <defs>
+        <linearGradient id="evolucao">
+            <stop offset="0%" stop-color="#102749"/>
+            <stop offset="100%" stop-color="#D97706"
+                  stop-opacity="0"/>
+        </linearGradient>
+    </defs>
+
+    <rect width="210" height="32" rx="4"
+          fill="#102749"/>
+
+    <rect width="210" height="32" rx="4"
+          fill="url(#evolucao)"/>
+
+    <text x="105" y="20"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="12"
+          font-weight="bold"
+          letter-spacing="1"
+          fill="#F8FAFC">
+        TESTES DE INTEGRAÇÃO
+    </text>
+
+</svg>
