@@ -73,3 +73,8 @@ Competências técnicas em desenvolvimento contínuo. A intensidade das cores re
 ![CI/CD](./assets/especializacoes/ci-cd.svg)
 ![Containerização](./assets/especializacoes/containerizacao.svg)
 ![Deploy](./assets/especializacoes/deploy.svg)
+
+
+## Projetos
+
+[![Sistema de Gerenciamento Bibliotecário](./assets/projetos/biblioteca.svg)](https://github.com/Richardbelo/sistema-gerenciamento-biblioteca)
