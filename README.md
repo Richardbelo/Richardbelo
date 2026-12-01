@@ -40,3 +40,20 @@ Tecnologias utilizadas e em aprofundamento.
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-181717?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-181717?style=for-the-badge&logo=pycharm&logoColor=white)
+
+
+## Áreas de especialização
+
+Competências técnicas em desenvolvimento contínuo. A intensidade das cores representa a evolução do aprendizado, considerando fundamentos, prática, aplicação em projetos e autonomia técnica.
+
+### Desenvolvimento Back-end
+
+![API REST](https://raw.githubusercontent.com/Richardbelo/Richardbelo/main/assets/especializacoes/api-rest.svg)
+
+### Arquitetura e dados
+
+### Segurança de aplicações
+
+### Qualidade de software
+
+### DevOps
