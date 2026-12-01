@@ -61,6 +61,10 @@ Competências técnicas em desenvolvimento contínuo. A intensidade das cores re
 
 ### Segurança de aplicações
 
+![Autenticação](./assets/especializacoes/autenticacao.svg)
+![Autorização](./assets/especializacoes/autorizacao.svg)
+![Segurança Web](./assets/especializacoes/seguranca-web.svg)
+
 ### Qualidade de software
 
 ### DevOps
