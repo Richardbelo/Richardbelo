@@ -55,6 +55,10 @@ Competências técnicas em desenvolvimento contínuo. A intensidade das cores re
 
 ### Arquitetura e dados
 
+![Arquitetura de Software](./assets/especializacoes/arquitetura.svg)
+![Banco de Dados Relacional](./assets/especializacoes/banco-de-dados.svg)
+![SQL](./assets/especializacoes/sql.svg)
+
 ### Segurança de aplicações
 
 ### Qualidade de software
