@@ -1,4 +1,3 @@
-![Banner profissional](./assets/banner.svg)
 
 
 ## Sobre mim
@@ -41,7 +40,6 @@ Tecnologias utilizadas e em aprofundamento.
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-181717?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-181717?style=for-the-badge&logo=pycharm&logoColor=white)
 
-
 ## Áreas de especialização
 
 Competências técnicas em desenvolvimento contínuo. A intensidade das cores representa a evolução do aprendizado, considerando fundamentos, prática, aplicação em projetos e autonomia técnica.
@@ -59,17 +57,15 @@ Competências técnicas em desenvolvimento contínuo. A intensidade das cores re
 ![Banco de Dados Relacional](./assets/especializacoes/banco-de-dados.svg)
 ![SQL](./assets/especializacoes/sql.svg)
 
-
-### Qualidade de software
-
-![Testes Unitários](./assets/especializacoes/testes-unitarios.svg)
-![Testes de Integração](./assets/especializacoes/testes-integracao.svg)
-
+### Segurança de aplicações
 
 ![Autenticação](./assets/especializacoes/autenticacao.svg)
 ![Autorização](./assets/especializacoes/autorizacao.svg)
 ![Segurança Web](./assets/especializacoes/seguranca-web.svg)
 
 ### Qualidade de software
+
+![Testes Unitários](./assets/especializacoes/testes-unitarios.svg)
+![Testes de Integração](./assets/especializacoes/testes-integracao.svg)
 
 ### DevOps
