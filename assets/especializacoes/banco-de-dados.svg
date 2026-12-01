@@ -1,0 +1,30 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="230" height="32"
+     viewBox="0 0 230 32">
+
+    <defs>
+        <linearGradient id="evolucao">
+            <stop offset="0%" stop-color="#102749"/>
+            <stop offset="100%" stop-color="#9333EA"
+                  stop-opacity="0"/>
+        </linearGradient>
+    </defs>
+
+    <rect width="230" height="32" rx="4"
+          fill="#102749"/>
+
+    <rect width="230" height="32" rx="4"
+          fill="url(#evolucao)"/>
+
+    <text x="115" y="20"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="12"
+          font-weight="bold"
+          letter-spacing="1"
+          fill="#F8FAFC">
+        BANCO DE DADOS RELACIONAL
+    </text>
+
+</svg>
