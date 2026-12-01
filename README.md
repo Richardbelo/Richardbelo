@@ -75,6 +75,9 @@ Competências técnicas em desenvolvimento contínuo. A intensidade das cores re
 ![Deploy](./assets/especializacoes/deploy.svg)
 
 
+
 ## Projetos
 
 [![Sistema de Gerenciamento Bibliotecário](./assets/projetos/biblioteca.svg)](https://github.com/Richardbelo/sistema-gerenciamento-biblioteca)
+
+[![Sistema de Gestão de Franquias](./assets/projetos/franquias.svg)](https://github.com/Spectral-Pixels)
