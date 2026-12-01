@@ -69,3 +69,7 @@ Competências técnicas em desenvolvimento contínuo. A intensidade das cores re
 ![Testes de Integração](./assets/especializacoes/testes-integracao.svg)
 
 ### DevOps
+
+![CI/CD](./assets/especializacoes/ci-cd.svg)
+![Containerização](./assets/especializacoes/containerizacao.svg)
+![Deploy](./assets/especializacoes/deploy.svg)
