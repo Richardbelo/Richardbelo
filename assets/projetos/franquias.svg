@@ -62,7 +62,7 @@
           font-size="23"
           font-weight="bold"
           fill="#F8FAFC">
-        Sistema de Gestão de Franquias
+        Projeto 00 — Plataforma Spectral Pixels
     </text>
 
     <!-- Descricao -->
@@ -70,14 +70,14 @@
           font-family="Arial, sans-serif"
           font-size="15"
           fill="#94A3B8">
-        Sistema empresarial de gestão financeira e CRM.
+        Site institucional e vitrine interativa de soluções de software.
     </text>
 
     <text x="26" y="111"
           font-family="Arial, sans-serif"
           font-size="15"
           fill="#94A3B8">
-        Desenvolvimento colaborativo com foco em soluções reutilizáveis.
+        Projeto colaborativo de evolução contínua e expansão do portfólio.
     </text>
 
     <!-- Back-end -->
@@ -91,26 +91,26 @@
           font-size="12"
           fill="#60A5FA">Back-end</text>
 
-    <!-- CRM -->
+    <!-- Infraestrutura -->
     <rect x="138" y="135"
-          width="104" height="25" rx="4"
+          width="124" height="25" rx="4"
           fill="#172F50" stroke="#25466D"/>
 
-    <text x="190" y="152"
+    <text x="200" y="152"
           text-anchor="middle"
           font-family="Arial, sans-serif"
           font-size="12"
-          fill="#60A5FA">CRM</text>
+          fill="#60A5FA">Infraestrutura</text>
 
-    <!-- Gestao empresarial -->
-    <rect x="250" y="135"
+    <!-- Evolucao continua -->
+    <rect x="270" y="135"
           width="160" height="25" rx="4"
           fill="#172F50" stroke="#25466D"/>
 
-    <text x="330" y="152"
+    <text x="350" y="152"
           text-anchor="middle"
           font-family="Arial, sans-serif"
           font-size="12"
-          fill="#60A5FA">Gestão empresarial</text>
+          fill="#60A5FA">Evolução contínua</text>
 
 </svg>
